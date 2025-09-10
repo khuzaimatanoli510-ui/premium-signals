@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aviator Premium Signals</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    (function(){
+      // ✅ Tumhara Public Key
+      emailjs.init("il6Bfmiiiypzka3CZ");
+    })();
+  </script>
+  <style>
+    body {margin:0; font-family:'Poppins',sans-serif; background:#0f0f1a; color:#fff;}
+    header {background:linear-gradient(90deg,#ff0033,#cc0000); padding:20px; text-align:center; font-size:26px; font-weight:700;}
+    .hero {text-align:center; padding:60px 20px; background:#1c1c2e;}
+    .hero h1 {font-size:42px; margin-bottom:12px; color:#ff0033;}
+    .container {max-width:1100px; margin:40px auto; padding:20px;}
+    h2 {text-align:center; color:#ff0033; margin-bottom:20px; font-weight:700;}
+    .platforms {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px;}
+    .platform-card {background:#1c1c2e; border-radius:12px; padding:20px; text-align:center;}
+    .platform-card h3 {margin:0; font-size:20px;}
+    .buy-btn {margin-top:15px; padding:12px 20px; background:linear-gradient(90deg,#ff0033,#cc0000); border:none; border-radius:8px; color:#fff; font-weight:600; cursor:pointer;}
+    .buy-btn:hover {background:#a50000;}
+    .popup {display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); justify-content:center; align-items:center; z-index:999;}
+    .popup-content {background:#1c1c2e; padding:25px; border-radius:12px; width:380px; text-align:center;}
+    .popup-content h3 {margin-top:0; color:#ff0033;}
+    input[type="file"], input[type="email"] {margin:10px 0; padding:10px; width:90%; border-radius:6px; border:none;}
+    .close-btn {margin-top:15px; padding:10px 20px; background:#f44336; border:none; border-radius:8px; cursor:pointer; color:#fff; font-weight:600;}
+    .close-btn:hover {background:#d32f2f;}
+    .reviews {background:#1c1c2e; border-radius:12px; padding:20px; margin-top:40px;}
+    .review {border-bottom:1px solid #333; padding:8px 0; font-size:14px;}
+    .review:last-child {border-bottom:none;}
+    .add-review {margin-top:15px; text-align:center;}
+    .add-review input {padding:8px; width:80%; border-radius:8px; border:none; margin-bottom:10px;}
+    .add-review button {padding:10px 15px; background:linear-gradient(90deg,#ff0033,#cc0000); border:none; border-radius:8px; color:#fff; font-weight:600;}
+    footer {text-align:center; padding:15px; margin-top:40px; background:#1c1c2e; font-size:14px; color:#aaa;}
+  </style>
+</head>
+<body>
+  <header>🔥 Aviator Premium Signals 🔥</header>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Win Big with Premium Signals 🚀</h1>
+    <p>Choose your platform & receive accurate signals instantly</p>
+  </div>
+
+  <!-- Platforms -->
+  <div class="container">
+    <h2>🎮 Select Your Platform</h2>
+    <div class="platforms">
+      <div class="platform-card">
+        <h3>1xBet</h3>
+        <button class="buy-btn" onclick="openPackagePopup('1xBet')">Buy Now</button>
+      </div>
+      <div class="platform-card">
+        <h3>1Win</h3>
+        <button class="buy-btn" onclick="openPackagePopup('1Win')">Buy Now</button>
+      </div>
+      <div class="platform-card">
+        <h3>Mostbet</h3>
+        <button class="buy-btn" onclick="openPackagePopup('Mostbet')">Buy Now</button>
+      </div>
+      <div class="platform-card">
+        <h3>Pak Games</h3>
+        <button class="buy-btn" onclick="openPackagePopup('Pak Games')">Buy Now</button>
+      </div>
+      <div class="platform-card">
+        <h3>Fantasy Gem</h3>
+        <button class="buy-btn" onclick="openPackagePopup('Fantasy Gem')">Buy Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Package Selection Popup -->
+  <div class="popup" id="packagePopup">
+    <div class="popup-content">
+      <h3 id="packagePlatformTitle">📦 Choose Package</h3>
+      <button class="buy-btn" onclick="selectPackage(15,'2000 Rs')">15 Signals – 2000 Rs</button><br><br>
+      <button class="buy-btn" onclick="selectPackage(25,'2700 Rs')">25 Signals – 2700 Rs</button><br><br>
+      <button class="buy-btn" onclick="selectPackage(40,'3500 Rs')">40 Signals – 3500 Rs</button>
+      <br><br>
+      <button class="close-btn" onclick="closePopup('packagePopup')">Close</button>
+    </div>
+  </div>
+
+  <!-- Payment Popup -->
+  <div class="popup" id="paymentPopup">
+    <div class="popup-content">
+      <h3 id="paymentTitle">💳 Payment</h3>
+      <p><b>Account Holder:</b> Iftikhar Ali</p>
+      <p><b>Bank:</b> Easypaisa</p>
+      <p><b>Account Number:</b> <span style="font-weight:700; font-size:18px;">03333082762</span></p>
+      <hr>
+      <p>📤 Upload Payment Screenshot:</p>
+      <input type="file" id="paymentScreenshot" accept="image/*"><br><br>
+      <p>📧 Enter your Gmail:</p>
+      <input type="email" id="userEmail" placeholder="Enter your Gmail" required>
+      <br><br>
+      <button class="buy-btn" onclick="sendOrder()">Submit</button>
+      <button class="close-btn" onclick="closePopup('paymentPopup')">Close</button>
+    </div>
+  </div>
+
+  <!-- Reviews -->
+  <div class="container reviews">
+    <h2>⭐ Customer Reviews</h2>
+    <div id="reviewsList">
+      <div class="review">🔥 Amazing signals! Won big in Aviator.</div>
+      <div class="review">💯 Very accurate and helpful.</div>
+      <div class="review">🚀 Best platform for signals, worth the price.</div>
+      <div class="review">💰 Made profit on my first try!</div>
+      <div class="review">🔥 Got my signals on time, perfect results.</div>
+    </div>
+    <div class="add-review">
+      <input type="text" id="newReview" placeholder="Write your review...">
+      <button onclick="addReview()">Add Review</button>
+    </div>
+  </div>
+
+  <footer>© 2025 Aviator Signals | Demo Website</footer>
+
+  <script>
+    let selectedPlatform = "";
+    let selectedCount = 0;
+    let selectedPrice = "";
+
+    function openPackagePopup(platform) {
+      selectedPlatform = platform;
+      document.getElementById("packagePlatformTitle").innerText = "📦 Choose Package - " + platform;
+      document.getElementById("packagePopup").style.display = "flex";
+    }
+
+    function selectPackage(count, price) {
+      selectedCount = count;
+      selectedPrice = price;
+      closePopup("packagePopup");
+      document.getElementById("paymentTitle").innerText = `💳 Payment - ${selectedPlatform} (${count} Signals - ${price})`;
+      document.getElementById("paymentPopup").style.display = "flex";
+    }
+
+    function closePopup(id) {
+      document.getElementById(id).style.display = "none";
+    }
+
+    function generateSignals(count) {
+      let signals = "";
+      let now = new Date();
+      for (let i = 0; i < count; i++) {
+        let time = new Date(now.getTime() + i*60000);
+        let hours = time.getHours() % 12 || 12;
+        let minutes = time.getMinutes().toString().padStart(2,'0');
+        let ampm = time.getHours() >= 12 ? "PM" : "AM";
+        let multiplier = (Math.random() * (10 - 1.1) + 1.1).toFixed(2) + "x";
+        signals += `${hours}:${minutes} ${ampm} → ${multiplier}\n`;
+      }
+      return signals;
+    }
+
+    function sendOrder() {
+      let email = document.getElementById("userEmail").value;
+      let screenshot = document.getElementById("paymentScreenshot").value;
+
+      if (!selectedCount) {
+        alert("⚠️ Please select a package first!");
+        return;
+      }
+      if (!email.includes("@gmail.com")) {
+        alert("⚠️ Please enter a valid Gmail address!");
+        return;
+      }
+      if (screenshot === "") {
+        alert("⚠️ Please upload payment screenshot!");
+        return;
+      }
+
+      let signals = generateSignals(selectedCount);
+
+      let templateParams = {
+        to_email: email,
+        message: `📩 Thank you for your order!\n\nPlatform: ${selectedPlatform}\nPackage: ${selectedCount} Signals (${selectedPrice})\n\nHere are your demo signals:\n\n${signals}\n⚡ Good luck!`
+      };
+
+      // ✅ Tumhara correct Service ID aur Template ID
+      emailjs.send("service_a2ykp5e","template_aix0l2e",templateParams)
+        .then(function(response) {
+          alert("✅ Signals sent to " + email);
+          closePopup("paymentPopup");
+        }, function(error) {
+          alert("❌ Failed to send: " + JSON.stringify(error));
+        });
+    }
+
+    function addReview() {
+      let reviewText = document.getElementById("newReview").value;
+      if(reviewText !== "") {
+        let div = document.createElement("div");
+        div.className = "review";
+        div.innerText = reviewText;
+        document.getElementById("reviewsList").appendChild(div);
+        document.getElementById("newReview").value = "";
+      }
+    }
+  </script>
+</body>
+</html>
